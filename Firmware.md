@@ -1,4 +1,3 @@
-# Firmware
 Firmware for the device is built in [SW4STM32](http://www.openstm32.org/HomePage) IDE, mostly written in C++.
 
 .dfu output file generation is included in post-build steps, which requires [HEX2DFU.exe](https://community.st.com/servlet/JiveServlet/download/146386-1-7472/HEX2DFU_REL001.zip)
