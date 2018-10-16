@@ -1,7 +1,6 @@
-Firmware for the device is built in [SW4STM32](http://www.openstm32.org/HomePage) IDE, mostly written in C++.
+Firmware for the device is built in [SW4STM32](http://www.openstm32.org/HomePage) IDE, mostly written in C++. STM32 HAL libraries are used to access hardware, some of the hardware initialization functions are generated using STM32Cube.
 
-.dfu output file generation is included in post-build steps, which requires [HEX2DFU.exe](https://community.st.com/servlet/JiveServlet/download/146386-1-7472/HEX2DFU_REL001.zip)
-command line tool, it can be downloaded from [here](https://community.st.com/thread/37026-dfu-fail-verify-8-byte-align-magic) (.exe file shall be put in the Firmware folder).
+.dfu output file generation is included in post-build steps, which uses dfu-convert python script, which can be downloaded from [this repository](https://github.com/plietar/dfuse-tool) (script shall be put into the Firmware folder).
 
 ## Implementation
 
