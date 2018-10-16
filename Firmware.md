@@ -4,6 +4,9 @@ Firmware for the device is built in [SW4STM32](http://www.openstm32.org/HomePage
 command line tool, it can be downloaded from [here](https://community.st.com/thread/37026-dfu-fail-verify-8-byte-align-magic) (.exe file shall be put in the Firmware folder).
 
 ## Implementation
+
+![Firmware class structure](https://github.com/zukaitis/midi-grid/blob/master/Images/firmware_structure.png)
+
 ### Grid
 Whole control of the grid - LED refreshing and button state acquisition - is performed by a specifically configured DMA. During one cycle DMA latches column selection outputs,
 loads timers with desired PWM output values, and reads button input values. After updating all the matrix, DMA generates interrupt, which indicates, that button input values
