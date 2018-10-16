@@ -15,7 +15,7 @@ should be checked for changes. Using DMA significantly reduces CPU load, as it d
 
 ### LCD
 LCD is interfaced through SPI, using DMA. LCD backlight is connected on MOSI output of another SPI peripheral, and brightness of backlight is regulated by changing the data, that
-is constantly transmitted by backlight SPI controller - this imitates an independent PWM output and does not use processor resources.
+is constantly transmitted by dedicated SPI controller - this imitates an independent PWM output and does not use any processor resources.
 
 ### Program
 Currently there is only one operating mode, which is used to work with Ableton and Launchpad95g script. In this mode, LED colours are set according to MIDI messages received from
